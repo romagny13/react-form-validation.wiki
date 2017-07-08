@@ -1,3 +1,5 @@
+# Installation
+
 ```
 npm i romagny13-react-form-validation -S
 ```
