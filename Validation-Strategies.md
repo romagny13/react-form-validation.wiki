@@ -14,6 +14,3 @@
 
 ... other scenarios
 
-# Lib examples
-
-To run examples `npm i` then `npm run dev`
