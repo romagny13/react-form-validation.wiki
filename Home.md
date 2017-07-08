@@ -1,6 +1,7 @@
 # React Form Validation
 
 Helpers: allow to validate simple form (without components or with another component framework )
+
 * **Validations**: 
     * _required_: default or custom message
     * _minlength_: value (by default 3) + default or custom message
@@ -22,7 +23,9 @@ Helpers: allow to validate simple form (without components or with another compo
     * _clone_: clone an object
     * _extend_: extend a source object with another object
 
+
 Components: allow to bind value and notify on value change (onValueChange) and on touch / blur (onTouch)
+
 * **Input** value + type ('text', 'email', 'password', 'search', 'file', 'color', 'date', 'month', 'time', 'week', 'tel', 'url', 'number', 'range') and shortcuts:
     * _Text_
     * _Email_
