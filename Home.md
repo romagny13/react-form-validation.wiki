@@ -1,6 +1,6 @@
 # React Form Validation
 
-Helpers: allow to validate simple form (without components or with another component framework )
+Helpers: allow to validate simple form (with no components or with another component framework )
 
 * **Validations**: 
     * _required_: default or custom message
