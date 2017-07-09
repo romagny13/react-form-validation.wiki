@@ -1,9 +1,8 @@
 # FormGroup and CompleteFormGroup
 
-**CompleteFormGroup** allow to show error, success and feedback
+Allow to show error and success
 
 * The **error message** is displayed (in a `span`) if **canChangeValidationState** is **true** and **error** is defined
-* If **renderFeedback** is **true** (false by default) a **span with a glyphicon** remove is displayed
 * If **renderSuccess** is **true** (false by default) and **canChangeValidationState** is **true** with **no error**, a **span with a glyphicon** ok is displayed
 
 * _2 states_ with _no renderSuccess_: "normal" and "error"
@@ -18,20 +17,8 @@ renderSuccess | `boolean` | `false` | render success if true
 className | `string` | `form-group` | group class name
 errorClassName | `string` | `has-error` | class added on group div with error
 successClassName | `string` | `has-success` | class added on group div with success
-feedbackClassName | `string` | `has-feedback` | class added on group div with feedback
-errorFeedbackClassName | `string` | `fa fa-times feedback` * | class with font icon added on span that displays feedback on error
-successFeedbackClassName  | `string` | `fa fa-check feedback` * | class with icon added on span that displays feedback on success
 
 _*: Use Font Awesome_
-
-**FormGroup** allow to show error
-
-props | type | default | description 
--------- |  -------- |  -------- |  -------- 
-error | `string` | | the error message
-canChangeValidationState | `boolean` | `false` | allow display error / success / feedback
-className | `string` | `form-group` | group class name
-errorClassName | `string` | `has-error` | class added on group div with error
 
 _Examples:_
 
