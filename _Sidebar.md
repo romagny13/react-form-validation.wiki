@@ -29,5 +29,3 @@
 [[Select]]
 
 [[Submit and Reset buttons]]
-
-[[Examples]]
