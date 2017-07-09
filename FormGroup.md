@@ -42,10 +42,10 @@ _Examples:_
 </CompleteFormGroup>
 ```
 
-With _feedback_ and _success_
+With _success_
 
 ```xml
- <CompleteFormGroup error={errors["firstname"]} canChangeValidationState={submitted} renderSuccess renderFeedback>
+ <FormGroup error={errors["firstname"]} canChangeValidationState={submitted} renderSuccess>
     <Label htmlFor="firstname" className="control-label" asterisk>Firstname</Label>
     <Text id="firstname" name="firstname" value={model["firstname"]} onValueChange={onValueChange} className="form-control" autoFocus />
 </FormGroup>
@@ -58,4 +58,17 @@ With _no error_ displayed
     <Label>Note</Label>
     <TextArea name="note" value={model["note"]} onValueChange={onValueChange} className="form-control" rows="5" />
 </FormGroup>
+```
+
+Create a custom FormGroup
+```
+const CustomFormGroup = ({ canChangeValidationState, error, children, onValueChange }) => {
+
+    return (
+        <FormGroup className={canChangeValidationState ? error ? 'form-group has-error has-feedback' : 'form-group has-success has-feedback' : 'form-group'} error={error} canChangeValidationState={canChangeValidationState} renderSuccess>
+            {children}
+            {canChangeValidationState && <FontIcon iconName={error ? "times" : "check"} className="feedback" />}
+        </FormGroup>
+    );
+};
 ```
