@@ -60,8 +60,11 @@ With _no error_ displayed
 </FormGroup>
 ```
 
-Create a custom FormGroup
-```
+## Create a custom FormGroup
+
+Example with feedback
+
+```js
 const CustomFormGroup = ({ canChangeValidationState, error, children, onValueChange }) => {
 
     return (
