@@ -29,13 +29,40 @@ Components: allow to bind value and notify on value change (onValueChange) and o
 * **Password**: input type type password with eye component (allow to show password)
 * **Checkbox**: _checked_
 * **CheckboxGroup**: _dataSource_ + _values_. Its possible to use a custom **renderFunction**
+* **Radio**: _checked_
 * **RadioGroup**: _dataSource_ + _value_. Its possible to use a custom **renderFunction**
-* **Select**: _dataSource_ + _value_
+* **Select**: _dataSource_ + _value_  or _values with multiple_
 * **TextArea**: _value_
 * **FormGroup**: allow to show error and success (classNames based on Bootstrap: has-error, has-success, etc.) if **canChangeValidationState** is true
 * **Form**: Form with noValidate by default
 * **Label**: allow to display _asterisk_ for required field
 * **FontIcon**: allow to show an icon (Font Awesome) by name (example: for 'fa fa-check', set the iconName to 'check') + **EyeIcon**
-* **HelpBlock** a span with the class name 'help-block'
+* **ErrorBlock** a span with the class name 'error-block'
 * **Submit**: can be disabled if has errors (pass _errors_)
 * **Reset**: clone _initialState_ (form model, errors, etc.) and pass inital state **onReset**
+
+## Installation
+
+```
+npm i romagny13-react-form-validation -S
+```
+Require **Font Awesome**. With a `cdn`:
+```xml
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+```
+... Or with `Webpack` (+ `css-loader`):
+```
+npm i font-awesome -S
+```
+```js
+import '../node_modules/font-awesome/css/font-awesome.css';
+```
+
+## Documentation
+
+* [Components](https://romagny13.github.io/react-form-validation/)
+* [Wiki](https://github.com/romagny13/react-form-validation/wiki)
+
+## Lib examples
+
+To run examples `npm i` then `npm run dev`
